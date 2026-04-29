@@ -28,8 +28,9 @@ You can run this instantly in your browser without any build tools!
 5. **Hyperlocal Services Tab**: Mocked list of nearby hospitals, auto mechanics, etc. with distance and ratings.
 
 ## Tech Stack
-- HTML5
-- Vanilla CSS3 (Custom styling, variables, animations)
-- Vanilla JavaScript (ES6)
-- Leaflet.js & OpenStreetMap (for maps)
-- FontAwesome (for icons)
+Frontend: React Native, React.js, Tailwind CSS, Web Speech API
+Backend: Node.js, Express.js, Socket.io
+Database: Firebase Realtime DB, PostgreSQL
+Auth: Aadhaar API, Firebase Auth
+APIs: Google Maps API, Firebase Cloud Messaging
+Infra: AWS, Firebase Hosting
